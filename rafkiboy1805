@@ -1,0 +1,98 @@
+<!DOCTYPE html><html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kenalin Aku Rafki⚡</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #b0b0b0, #d8d8d8, #f0f0f0);
+      color: #333;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      text-align: center;
+      overflow-x: hidden;
+    }h1 {
+  font-size: 2.8rem;
+  margin-bottom: 0.5rem;
+  color: #ff4081;
+}
+
+p {
+  font-size: 1.1rem;
+  max-width: 500px;
+  line-height: 1.6;
+  margin: 0.5rem auto;
+}
+
+.avatar {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #ff80ab, #b388ff);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2rem;
+  font-weight: bold;
+  color: white;
+  margin: 1.5rem 0;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.buttons a {
+  display: inline-block;
+  background: #ff4081;
+  color: white;
+  padding: 10px 20px;
+  margin: 10px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.buttons a:hover {
+  background: #f50057;
+  transform: translateY(-3px);
+}
+
+#story {
+  display: none;
+  margin-top: 2rem;
+  animation: fadeIn 1s ease forwards;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+  </style>
+</head>
+<body>
+  <h1>Hai!!, Kenalin aku Rafki⚡</h1>
+  <div class="avatar">RK</div>
+  <p>Orang biasa yang suka hal-hal nggak biasa 😆</p>
+  <p>Katanya aku random, tapi aslinya sih... cuma suka bikin senyum 😜</p>
+  <p>Tenang aja, aku nggak gigit — kecuali kalau kamu nyium aroma kopi duluan ☕💞</p>  <div class="buttons">
+    <a href="https://wa.me/6285378838056?text=Hai%20Rafki%2C%20aku%20nemu%20websitemu%20nih%20%F0%9F%98%81" target="_blank">Chat aja 💬</a>
+    <a href="#" id="nextBtn">Lanjut kenalan 👉</a>
+    <a href="rafki_intro.html" download>Unduh Halaman 💾</a>
+  </div>  <div id="story">
+    <p>Hmm... jadi kamu beneran lanjut baca ya 😳</p>
+    <p>Yah, kalau udah di sini, mungkin semesta emang pengen kita kenalan lebih jauh 💫</p>
+    <p>Gimana? Mau kopi bareng atau cukup senyum dari jauh aja? 😁☕</p>
+  </div>  <script>
+    document.getElementById('nextBtn').addEventListener('click', function(e) {
+      e.preventDefault();
+      const story = document.getElementById('story');
+      story.style.display = 'block';
+      story.scrollIntoView({ behavior: 'smooth' });
+    });
+  </script></body>
+</html>
